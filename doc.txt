@@ -1,0 +1,70 @@
+***************************************************
+
+NAME : RAGHUL 
+BATCH NO : 26022C
+STUDENT ID : 26022_319
+PROJECT NAME : ADDRESS BOOK MANAGEMENT SYSTEM.
+
+**************************************************
+
+Project Description :-
+
+-The Address Book Management System is used to manage contact details.    
+-It allows users to add, search, edit, delete and view contacts. 
+-It also saves contact details in a CSV file and loads them when the program starts. 
+-This project uses structures, arrays, functions and file handling in C.
+
+Technologies Used :-
+
+- C Programming
+- Structures and Arrays
+- Functions and Strings
+- File Handling
+- CSV File
+
+4. Main Features:-
+
+- Create Contact: Add a new contact.
+- Search Contact: Find contacts by name, phone or email.
+- Edit Contact: Update existing details.
+- Delete Contact: Remove unwanted contacts.
+- List Contacts: Display all saved contacts.
+- Save and Exit: Save contact details and close the application.
+
+5. Input Validation:-
+
+- Name accepts letters and spaces only.
+- Phone number must contain 10 digits and start with 6–9.
+- Email must follow the required format.
+- Maximum 5 attempts are allowed for validation.
+
+6. Sample Output:-
+
+========== ADDRESS BOOK ==========
+
+1. CREATE CONTACT
+2. SEARCH CONTACT
+3. EDIT CONTACT
+4. DELETE CONTACT
+5. LIST ALL CONTACTS
+6. SAVE AND EXIT
+
+ENTER YOUR CHOICE: 1
+
+ENTER NAME: RAGHUL
+ENTER PHONE NUMBER: 9876543210
+ENTER EMAIL: raghu@gmail.com
+
+✅ CONTACT CREATED SUCCESSFULLY!
+
+7. Learning Outcomes:-
+
+- Learned how to use structures and arrays.
+- Practised functions and string handling.
+- Understood file handling in C.
+- Improved logical thinking and problem-solving skills.
+
+8. Conclusion:-
+
+-This project provides a simple way to manage contact details. 
+-It helped me improve my C programming knowledge and understand how to store and retrieve data using file handling.
